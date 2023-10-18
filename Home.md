@@ -4,7 +4,7 @@
 ## Heading 2
 ### Heading 3
 
-[Link to homepage](https://github.com/Mishulan/plain-text-test/wiki/_new)
+[Link to Release schedule](/Mishulan/plain-text-test/wiki/Release-schedule)
 
 image:
 ![logo](https://ak.imgag.com/product/siteassets/general/3519314/image.png)
